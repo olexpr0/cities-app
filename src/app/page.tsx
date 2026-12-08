@@ -10,9 +10,8 @@ export default function HomePage() {
       <div className="hero">
         <h1>Dokąd jedziesz następnym razem?</h1>
         <p>
-          Zebraliśmy miasta z różnych kontynentów razem z orientacyjnym
-          kosztem jednego dnia pobytu. Wyszukaj miasto po nazwie, posortuj listę
-          według ceny albo zostaw tylko jeden kontynent.
+          Miasta z różnych kontynentów i orientacyjny koszt jednego dnia pobytu
+          w każdym z nich.
         </p>
         <Link href="/cities" className="button">
           Przeglądaj miasta

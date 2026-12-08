@@ -6,7 +6,7 @@
     "country": "Hiszpania",
     "continent": "Europa",
     "dailyCost": 450,
-    "description": "Stolica Katalonii nad Morzem Śródziemnym. Warto zobaczyć Sagradę Familię i Park Güell zaprojektowane przez Antoniego Gaudíego, a wieczorem przejść się po Dzielnicy Gotyckiej."
+    "description": "Stolica Katalonii nad Morzem Śródziemnym. Antoni Gaudí zaprojektował tu Sagradę Familię i Park Güell, a wieczorem najwięcej ludzi chodzi po Dzielnicy Gotyckiej."
   },
   {
     "id": 2,
@@ -60,7 +60,7 @@
     "country": "Holandia",
     "continent": "Europa",
     "dailyCost": 580,
-    "description": "Centrum przecinają kanały, które najlepiej oglądać z łodzi. Warto odwiedzić Rijksmuseum z obrazami Rembrandta i Dom Anny Frank, ale bilety do niego trzeba kupić z wyprzedzeniem."
+    "description": "Centrum przecinają kanały, które najlepiej oglądać z łodzi. W Rijksmuseum wiszą obrazy Rembrandta. Bilety do Domu Anny Frank trzeba kupić z wyprzedzeniem."
   },
   {
     "id": 8,
@@ -105,7 +105,7 @@
     "country": "Wietnam",
     "continent": "Azja",
     "dailyCost": 160,
-    "description": "Stolica Wietnamu z ciasną starówką, po której jeździ mnóstwo skuterów. Warto obejść jezioro Hoàn Kiếm i spróbować zupy pho, a z miasta łatwo zorganizować wycieczkę do zatoki Ha Long."
+    "description": "Stolica Wietnamu z ciasną starówką, po której jeździ mnóstwo skuterów. Na jej skraju leży jezioro Hoàn Kiếm, a zupę pho podaje prawie każdy bar. Z miasta łatwo zorganizować wycieczkę do zatoki Ha Long."
   },
   {
     "id": 13,
@@ -150,7 +150,7 @@
     "country": "Argentyna",
     "continent": "Ameryka Południowa",
     "dailyCost": 280,
-    "description": "Stolica Argentyny, w której wieczorami tańczy się tango w milongach i na ulicach. Warto zobaczyć kolorową dzielnicę La Boca i cmentarz Recoleta, a na kolację zamówić argentyński stek."
+    "description": "Stolica Argentyny, w której wieczorami tańczy się tango w milongach i na ulicach. Za dnia można przejść się po kolorowej dzielnicy La Boca i cmentarzu Recoleta, a na kolację zamówić argentyński stek."
   },
   {
     "id": 18,
